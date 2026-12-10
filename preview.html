@@ -197,7 +197,7 @@
       document.title = 'Демо-просмотр — ' + label;
 
       const frame = document.getElementById('previewFrame');
-      frame.src = './' + rawSite + '/index.html';
+      frame.src = './' + rawSite + '/index.html?v=' + Date.now();
 
       // Auto-select mobile frame if opened from a narrow mobile screen, or full width on desktop
       if (window.innerWidth <= 760) {
